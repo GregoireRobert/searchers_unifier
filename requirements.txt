@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic[email]
+pydantic-settings
+redis
+stripe
+itsdangerous
+sqlalchemy
